@@ -1,0 +1,200 @@
+/* ===== Global Style ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: #f4f6f9;
+  color: #333;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ===== Header ===== */
+header {
+  background: linear-gradient(135deg, #1e293b, #0f172a);
+  padding: 1rem 2rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+}
+
+header nav {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+}
+
+header nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+header nav a:hover {
+  color: #38bdf8;
+}
+
+/* ===== Main ===== */
+main {
+  flex: 1;
+  width: 90%;
+  max-width: 1000px;
+  margin: 2rem auto;
+}
+
+/* ===== Title ===== */
+h1 {
+  text-align: center;
+  margin-bottom: 2rem;
+  color: #0f172a;
+  font-size: 2rem;
+}
+
+/* ===== Error Message ===== */
+.error {
+  background: #fee2e2;
+  color: #dc2626;
+  padding: 1rem;
+  border-radius: 10px;
+  margin-bottom: 1rem;
+  border-left: 5px solid #dc2626;
+}
+
+/* ===== Add Form ===== */
+.form-add {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 16px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px,1fr));
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.form-add input {
+  padding: 0.9rem;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  outline: none;
+  transition: 0.3s;
+}
+
+.form-add input:focus {
+  border-color: #0ea5e9;
+  box-shadow: 0 0 0 3px rgba(14,165,233,0.2);
+}
+
+.form-add button {
+  background: #0ea5e9;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 0.9rem;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.form-add button:hover {
+  background: #0284c7;
+}
+
+/* ===== User List ===== */
+.user-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.user-list li {
+  background: white;
+  padding: 1rem;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.07);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+/* ===== Inline Form ===== */
+.form-inline {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.form-inline input {
+  padding: 0.7rem;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  min-width: 150px;
+}
+
+.form-inline input:focus {
+  border-color: #38bdf8;
+  outline: none;
+}
+
+/* ===== Buttons ===== */
+.form-inline button {
+  border: none;
+  padding: 0.7rem 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: 0.3s;
+}
+
+/* Edit Button */
+form[action*="edit"] button {
+  background: #22c55e;
+  color: white;
+}
+
+form[action*="edit"] button:hover {
+  background: #16a34a;
+}
+
+/* Delete Button */
+form[action*="delete"] button {
+  background: #ef4444;
+  color: white;
+}
+
+form[action*="delete"] button:hover {
+  background: #dc2626;
+}
+
+/* ===== Footer ===== */
+footer {
+  background: #0f172a;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+  margin-top: auto;
+  font-size: 0.95rem;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+  .user-list li {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 1rem;
+  }
+
+  .form-inline {
+    flex-direction: column;
+  }
+
+  .form-inline input {
+    width: 100%;
+  }
+}
